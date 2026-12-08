@@ -1,0 +1,6 @@
+{
+  "name": "Seis Tarros — Finanzas Personales",
+  "description": "Gestión de finanzas personales con el método de los 6 tarros de T. Harv Eker, porcentajes editables, libro diario, categorías y etiquetas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

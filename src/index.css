@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #060E1F;
+    color: #F1F5F9;
+    letter-spacing: 0.01em;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, .font-editorial {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.brand-gradient-text {
+  background: linear-gradient(90deg, #2DD4FF 0%, #60A5FA 42%, #A855F7 78%, #E879F9 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.brand-cta-gradient {
+  background: linear-gradient(95deg, #22D3EE 0%, #3B82F6 46%, #8B5CF6 100%);
+}
+
+.brand-cta-gradient:hover {
+  background: linear-gradient(95deg, #38E0F8 0%, #4F92FF 46%, #9D6BF8 100%);
+}
+
+.hero-cobalt-violet {
+  background: linear-gradient(108deg, rgba(6, 56, 134, 0.92) 0%, rgba(18, 63, 152, 0.86) 44%, rgba(107, 33, 168, 0.90) 100%);
+}
+
+.pb-safe {
+  padding-bottom: max(env(safe-area-inset-bottom), 0.5rem);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
